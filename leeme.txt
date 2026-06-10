@@ -1,0 +1,6 @@
+1) Dockerizar esta aplicacion (crear Dockerfile)
+2) Crear un docker-compose.yml donde se defina:
+ - un servicio de BBDD MySQL 8.0
+ - adminer para navegar la BBDD
+3) Crear un docker-compose-dev.yml
+   Crear un docker-compose-prod.yml
